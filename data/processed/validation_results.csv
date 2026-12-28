@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,Accepted,Accepted,PASS,Validation passed
+T02,Missing or empty input,Rejected,Rejected,PASS,Empty dataset
+T03,Constraint violation,Rejected,Rejected,PASS,Negative demand
